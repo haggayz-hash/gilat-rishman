@@ -48,7 +48,7 @@ tr.totalRow td{background:#0f3d2e;color:#fff;font-weight:800;font-size:14px;bord
 </head>
 <body>
 <script>
-window.google={script:{run:{_ok:null,withSuccessHandler:function(f){this._ok=f;return this;},withFailureHandler:function(f){return this;},getData:function(){var d=localStorage.getItem('gilatDB');if(this._ok)this._ok(d||'');},saveData:function(s){localStorage.setItem('gilatDB',s);if(this._ok)this._ok('ok');},uploadFile:function(){alert('העלאת מסמכים לא זמינה בגרסת ההתנסות');}}}};
+window.google={script:{run:{_ok:null,withSuccessHandler:function(f){this._ok=f;return this;},withFailureHandler:function(f){return this;},getData:function(){var d=localStorage.getItem('gilatDB');if(this._ok)this._ok(d||'');},saveData:function(s){localStorage.setItem('gilatDB',s);},uploadFile:function(){alert('העלאת מסמכים לא זמינה בגרסת ההתנסות');}}}};
 </script>
 <div id="lock"><div class="lockBox"><h2>🔒 גילת רישמן</h2><p>הכנס סיסמה</p><input type="password" id="pwInput" placeholder="סיסמה" style="text-align:center;font-size:20px"><button class="big" onclick="checkPw()">כניסה</button><p id="pwErr" style="color:red;font-weight:800"></p></div></div>
 <div class="top"><h1>גילת רישמן - טיפול רגשי</h1><div>גרסה V19 - V18 מתוקן + חיפוש מטופל בלוח זמנים</div></div>
